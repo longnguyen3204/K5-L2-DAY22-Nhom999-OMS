@@ -2,10 +2,10 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm
-- Level và ca
-- Mã gói đề
-- URL fork
+- Tên nhóm: Nhom999
+- Level và ca: L2, ca chiều (class-b)
+- Mã gói đề: class-b-student
+- URL fork: https://github.com/longnguyen3204/K5-L2-DAY22-Nhom999-OMS
 
 ## Thành viên
 

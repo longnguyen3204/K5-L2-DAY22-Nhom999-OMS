@@ -11,7 +11,7 @@ Phân công chi tiết ở [PHAN_CONG.md](PHAN_CONG.md).
 ## 1. Chuẩn bị (A, B làm một lần)
 
 1. **Repo**: `git clone https://github.com/longnguyen3204/K5-L2-DAY22-Nhom999-OMS.git`. Nếu đã clone rồi thì `git pull`. Sau đó tạo `.venv` và cài thư viện theo [README](README.md#cài-và-kiểm-tra).
-2. **Gói ảnh ca chiều**: lấy `class-b-student.zip` từ nhóm, giải nén **ra ngoài thư mục repo**, rồi từ gốc repo chạy:
+2. **Gói ảnh ca chiều**: lấy `class-b-student.zip` từ Coach hoặc kênh của lớp. **Không** chuyển ảnh qua Drive hay dịch vụ ngoài ([docs/DATA_USAGE.md](docs/DATA_USAGE.md)). Nếu cần lấy từ bạn trong nhóm thì chép trực tiếp bằng USB hoặc qua mạng nội bộ của phòng lab. Giải nén **ra ngoài thư mục repo**, rồi từ gốc repo chạy:
    ```text
    python -m oms_lab install-pack --pack "../class-b-student"
    ```
