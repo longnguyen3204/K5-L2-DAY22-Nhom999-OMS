@@ -28,7 +28,7 @@ Ghi chú này dùng nội bộ, không phải tệp nộp và không có trong c
 
 1. **Belt khi thân người nhìn rõ mà không thấy dây chéo vai–hông của xe: `not_fastened`.** Áp dụng cả khi trẻ nằm trong ghế sơ sinh: đai riêng của ghế trẻ không tính là dây an toàn của xe, đúng câu chữ trong guideline ("chỉ khi thấy dây chéo vai–hông"). Ghi "trẻ trong ghế sơ sinh, đai ghế trẻ không phải belt xe" vào bằng chứng câu QC 5.
 2. **Chỉ chọn `unknown` khi đã tăng sáng mà vẫn không thấy vùng ngực và vai**, ví dụ bị tay, vật hay người khác che, hoặc quá tối. Ảnh tối chưa phải lý do để chọn `unknown`: ở `c02`, ảnh gốc rất tối nhưng tăng sáng lên thì thấy rõ không có dây.
-3. **Bị cắt ở mép khung thì không bật `occluded`.** Chỉ bật khi một vật hay người khác che một phần người hoặc ghế. Box vẫn chỉ ôm phần nằm trong khung.
+3. **Bị cắt ở mép khung thì không bật `occluded`.** Chỉ bật khi một vật hay người khác che một phần người hoặc ghế. Box vẫn chỉ ôm phần nằm trong khung. **Trẻ ngồi trong `child_seat` không tính là che ghế**, nên `child_seat` có trẻ vẫn để `occluded=0`, trừ khi có vật bên ngoài che. C chốt quy ước này khi review.
 4. **Gán `age=child` cần căn cứ: thường là người nhỏ ngồi trong ghế trẻ hoặc ghế sơ sinh.** Ảnh tối thì tăng sáng để xác nhận có `child_seat` rồi mới gán `child`. Ngoại lệ là trẻ được người lớn bế: không có ghế trẻ, hai `person` cùng ghế, ghi lý do vào review log. Box nào gán `child` cũng phải bật `can_review`.
 
 ## Bài học dùng cho ảnh bài làm

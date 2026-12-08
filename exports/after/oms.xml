@@ -70,7 +70,7 @@
       <attribute name="belt">not_fastened</attribute>
       <attribute name="can_review">false</attribute>
     </box>
-    <box label="child_seat" source="manual" occluded="1" xtl="126.77" ytl="209.45" xbr="405.96" ybr="640.00" z_order="0">
+    <box label="child_seat" source="manual" occluded="0" xtl="126.77" ytl="209.45" xbr="405.96" ybr="640.00" z_order="0">
       <attribute name="seat">S3</attribute>
     </box>
     <box label="person" source="file" occluded="0" xtl="130.10" ytl="226.30" xbr="351.80" ybr="585.12" z_order="0">
