@@ -11,8 +11,6 @@
 
 ## Before/after và ca khó
 
-Ghi tên ảnh, mã annotation khi có, bất đồng giữa hai lượt gán và cách reviewer xử lý. Nêu trường hợp pose chưa đủ scope kèm bằng chứng.
-
 ### Nguồn nhãn khởi tạo
 
 - `wb11`–`wb20`: prelabel `work_noisy.xml` của lớp, B sửa theo ảnh.
@@ -52,7 +50,23 @@ Ghi tên ảnh, mã annotation khi có, bất đồng giữa hai lượt gán v�
 ### Pose chưa đủ scope
 
 - `wb13`: trẻ S3 trong ghế trẻ chỉ thấy phần chân, không có mốc đầu ID 1–5 visible hay occluded, nên ngoài scope. Không vẽ skeleton, giữ box OMS. Hai lượt thống nhất.
-- 8/8 ảnh pose: mỗi skeleton có đủ 17 ID và có box person cùng ảnh, cùng ghế.
+- 8/8 ảnh pose: mỗi skeleton có đủ 17 ID và có box person cùng ảnh, cùng ghế. 10 person trong 8 ảnh pose: 9 có skeleton, 1 ngoài scope (`wb13`).
+- Cả 9 skeleton đều đúng phía ảnh: với mọi cặp điểm, ID chẵn có x lớn hơn ID lẻ khi cả hai không outside.
+- Điểm `outside` (ra ngoài khung hoặc không suy được, đặt cờ `outside=1`, không dùng tọa độ giả):
+
+  | Ảnh | Skeleton | Visible | Outside |
+  |---|---|---:|---:|
+  | `wb01` | S3 | 7 | 7 |
+  | `wb03` | S3 | 12 | 3 |
+  | `wb03` | S5 | 13 | 2 |
+  | `wb04` | S3 | 12 | 1 |
+  | `wb05` | S3 | 12 | 1 |
+  | `wb08` | S5 | 13 | 3 |
+  | `wb08` | S3 | 15 | 1 |
+  | `wb09` | S5 | 10 | 4 |
+  | `wb20` | S5 | 15 | 1 |
+
+  `wb01` có 7 điểm outside nhưng vẫn có 7 điểm visible kèm mốc đầu, nên vẫn đủ scope (≥ 6 visible).
 
 ## QC và quyết định bàn giao
 
