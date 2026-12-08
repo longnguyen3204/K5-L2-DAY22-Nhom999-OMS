@@ -6,7 +6,7 @@ Ví dụ (chạy từ gốc repo, trong .venv):
 
 Đọc CVAT_URL và CVAT_TOKEN hoặc CVAT_USER/CVAT_PASSWORD từ .env ở gốc repo.
 Task trùng tên đã có thì bỏ qua, nên chạy lại không tạo trùng.
-Phân công theo PHAN_CONG.md.
+Phân công ảnh theo từng người nằm trong PLAN bên dưới.
 """
 import argparse, base64, json, time, uuid
 import urllib.request, urllib.error

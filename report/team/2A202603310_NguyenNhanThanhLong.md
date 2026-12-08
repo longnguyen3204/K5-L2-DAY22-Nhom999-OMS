@@ -20,7 +20,7 @@ Nguyễn Nhân Thành Long · 2A202603310 · trưởng nhóm, reviewer (vai C tr
   - Chỉnh lại vị trí điểm pose ở `wb08`, `wb09`, `wb20`, nơi điểm đánh ban đầu chưa chính xác.
   - Tăng sáng để kiểm belt. Đổi `wb02`, `wb03`, `wb04`, `wb05`, `wb15` từ `unknown` sang `not_fastened` vì không thấy dây chéo vai–hông.
 - **Ca đã giải quyết (`wb11`):** lượt đầu gán người trái ảnh S3, người phải ảnh S5. Lượt hai gán ngược lại. Hai box khớp vị trí (IoU 0,98 và 0,93) nên chỉ lệch ghế. Tôi chốt theo seat map `zoe_rear_v1` (trái ảnh = S3, phải ảnh = S5) và giữ bản lượt đầu, ghi lý do trong review log.
-- **Quy ước `occluded` cho `child_seat`:** bốn ghế có trẻ ngồi được gán cờ khác nhau. Tôi chốt quy ước "trẻ ngồi trong ghế không tính là che ghế" và áp đồng bộ cho 8 `child_seat` có trẻ. Quy ước được ghi vào review log và ghi chú calibration.
+- **Quy ước `occluded` cho `child_seat`:** bốn ghế có trẻ ngồi được gán cờ khác nhau. Tôi chốt quy ước "trẻ ngồi trong ghế không tính là che ghế" và áp đồng bộ cho 8 `child_seat` có trẻ. Quy ước được ghi vào review log và báo cáo nhóm.
 - **Quyết định bàn giao:** đề xuất Release dựa trên bản after 0 `ERROR`, review log không còn mục `open`, phiếu QC 8/8. Tỷ lệ lỗi box cuối cùng do Coach đo theo gold.
 
 ## Bằng chứng
