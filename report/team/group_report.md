@@ -13,6 +13,15 @@
 
 Ghi tên ảnh, mã annotation khi có, bất đồng giữa hai lượt gán và cách reviewer xử lý. Nêu trường hợp pose chưa đủ scope kèm bằng chứng.
 
+### Nguồn nhãn khởi tạo
+
+- `wb11`–`wb20`: prelabel `work_noisy.xml` của lớp, B sửa theo ảnh.
+- `wb06`–`wb10` (phần OMS của C): pre-label bằng công cụ của nhóm [src/prelabel_yolo.py](../../src/prelabel_yolo.py), dùng YOLO pose `yolo11m-pose.pt` trên ảnh đã tăng sáng. Công cụ được viết với hỗ trợ của AI (Claude). Pre-label có **3 box `person`**: `wb08` có 2 box (một box độ tin cậy 0,48), `wb09` có 1 box. Ba ảnh `wb06`, `wb07`, `wb10` không có box nào. Sau khi C review từng ảnh đã tăng sáng, bản cuối có **9 box**: 3 `person`, 4 `child_seat`, 2 `item`.
+  - Thêm 4 `child_seat` (`wb06`, `wb07`, `wb08`, `wb09`) và 2 `item` (`wb10`: túi ở S3, vật tròn ở S5). Công cụ không tạo hai lớp này.
+  - Sửa thuộc tính trên cả 3 `person`: `belt` từ `unknown` thành `not_fastened`. Box trẻ ở `wb08` S3 đổi `age=child` và bật `can_review`.
+  - Checker trên bản cuối: 0 `ERROR`, 1 `REVIEW` là `R_PENDING` ở `wb08`, do box trẻ đã bật `can_review`.
+- Các ảnh còn lại (`wb01`–`wb05`) gán từ ảnh trống. Lượt gán độc lập lần hai (OMS `wb08`, `wb11`, `wb13`, `wb15`, `wb17`, pose `wb08`, `wb13`, `wb20`) gán từ ảnh trống, **không** dùng pre-label nào, để so sánh hai lượt còn ý nghĩa.
+
 ## QC và quyết định bàn giao
 
 Liên kết phiếu QC và review log. Ghi Release, Hold hoặc Rework cùng căn cứ.
