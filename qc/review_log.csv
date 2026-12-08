@@ -23,3 +23,4 @@ d22_wb20.jpg,"C sửa pose trong task review: skeleton S5 dịch 14 điểm (4�
 d22_wb08.jpg,"OMS 2 lượt (C lượt đầu / B lượt hai, job export lab22_b_nhom999): 3/3 box ghép được; child_seat S3 IoU 0.95, person S3 IoU 0.87, person S5 IoU 0.97; thuộc tính khớp; khác duy nhất child_seat occluded C=0 / B=1",fixed,"Quy ước nhóm: chỉ bật occluded khi có vật bên ngoài che, trẻ ngồi trong ghế không tính; chốt child_seat S3 occluded=0, đồng bộ với wb13, wb15, wb17",C
 d22_wb02.jpg,Review OMS: person S5 belt unknown -> not_fastened,fixed,Tăng độ sáng thấy không có dây chéo vai–hông nên belt=not_fastened,C
 d22_wb03.jpg,Review OMS: person S3 và S5 belt unknown -> not_fastened,fixed,Tăng độ sáng thấy không có dây chéo vai–hông nên belt=not_fastened,C
+d22_wb18.jpg,"child_seat S3 (wb18) và child_seat S5 (wb20) có trẻ ngồi trong nhưng occluded=1, chưa theo quy ước nhóm",fixed,Đồng bộ quy ước: trẻ ngồi trong ghế không tính là che ghế; đổi occluded=0 cho cả hai ghế,C
