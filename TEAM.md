@@ -11,10 +11,8 @@
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
+| 1 | Nguyễn Nhân Thành Long | 2A202603310 | Trưởng nhóm, reviewer (C): fork và setup, gán OMS `wb06`–`wb10`, gộp bản before, đối chiếu hai lượt gán, review và xuất bản after, phiếu QC 4, review log, báo cáo nhóm, nộp bài |
+| 2 | Cao Quý Bình | | |
+| 3 | Hoàng Quang Trường | | |
 
 Giữ các cột của bảng để lệnh tự kiểm đối chiếu MSSV. Nhóm 4 người để trống hàng số 5. Mỗi thành viên nộp một [báo cáo cá nhân](report/team/MSSV_HoTen.md). Trưởng nhóm kiểm danh sách thành viên, báo cáo và tag trước khi nộp.
